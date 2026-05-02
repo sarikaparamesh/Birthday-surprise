@@ -1,0 +1,31 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: pink;
+}
+
+.card {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 300px;
+    border-radius: 10px;
+}
+
+img {
+    width: 150px;
+    cursor: pointer;
+}
+
+button {
+    padding: 10px;
+    margin-top: 10px;
+}
+
+#letter {
+    display: none;
+}
+
+#error {
+    color: red;
+}
